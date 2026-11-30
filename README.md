@@ -58,8 +58,8 @@ belgeleriniz için Dort ayrıca sorar. Dort kapanmazsa kurulum hiçbir şeyi de�
 kullanıcılar için kuruluysa Windows bir kez yönetici izni ister.
 
 **Kaldırma:** Ayarlar > Uygulamalar > Yüklü uygulamalar > Dort Lab > Kaldır. Dort'un değiştirdiği dosya türleri eski
-hâline döner, Gezgin'in Yeni menüsündeki Dort Lab girdileri silinir. Dort Lab tüm kullanıcılar için kurulduysa bu
-girdiler menüde kalabilir; tıklanınca dosya oluşmaz. Ayarlarınız ve kişisel sözlüğünüz silinmez.
+hâline döner, Gezgin'in Yeni menüsündeki Dort Lab girdileri silinir. Kurulumu başka bir yönetici hesabının
+parolasıyla yaptıysanız bu girdiler menüde kalabilir; tıklanınca dosya oluşmaz. Ayarlarınız ve kişisel sözlüğünüz silinmez.
 
 > Sürüm numarası hakkında: 1.3.0 **en yeni** sürümdür. Daha önce elden dağıtılmış 2.0.0 ve 2.1.0 numaralı deneme
 > kurulumları eskidir; numaralandırma yeniden başlatılmıştır. Bunlardan biri kuruluysa 1.3.0'ın kurulumu önce onu

@@ -67,8 +67,8 @@ menüleri, sorular ve kayıp önleyici korumalar eklendi.
   başkasına göndermeden önce, olanağınız varsa Office'te bir kez açıp deneyin.
 - Gezgin'in Yeni menüsünde Dort Lab girdileri görünmezse Dort Lab'ı bir kez açın ya da Seçenekler > Dosya türleri'ndeki
   kutuyu işaretleyin; gerekirse Gezgin'i yeniden başlatın.
-- Dort Lab tüm kullanıcılar için kurulduysa kaldırınca Gezgin'in Yeni menüsündeki Dort Lab girdileri kalabilir
-  (tıklanınca dosya oluşmaz).
+- Kurulum başka bir yönetici hesabının parolasıyla yapıldıysa, kaldırınca Gezgin'in Yeni menüsündeki Dort Lab
+  girdileri kalabilir (tıklanınca dosya oluşmaz).
 - Diğer sınırlar: [README](README.md#bilmeniz-gereken-sınırlar).
 
 ## Dort 1.2.0 (23 Kasım 2026)
