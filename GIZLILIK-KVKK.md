@@ -1,10 +1,13 @@
 # Gizlilik ve KVKK Bilgilendirmesi
 
-Son güncelleme: 23 Kasım 2026 · Dort 1.2.0
+Son güncelleme: 30 Kasım 2026 · Dort Lab 1.3.0
 
 Bu metin, Dort'u indiren ve kullanan kişileri 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında
 bilgilendirmek için hazırlanmıştır. Kısa özeti şudur: **Dort sizden kişisel veri toplamaz.** Program bilgisayarınızda
 çalışır; belgeleriniz, ayarlarınız ve kullanım bilgileriniz geliştiriciye ya da başka birine gönderilmez.
+
+1.3.0'dan başlayarak programın adı **Dort Lab**'dır. Bu metindeki "Dort", Dort Lab'ı ve içindeki uygulamaları (WLab,
+ExLab, SunLab, PdfLab, NotLab, FotoLab, WebLab, FaturaLab) kapsar.
 
 ## 1. Kim tarafından hazırlanmıştır
 
@@ -31,9 +34,10 @@ gönderilmez; dilediğiniz zaman silebilirsiniz.
 
 | Ne | Nerede | Not |
 |---|---|---|
-| Ayarlar ve son açılan dosyaların listesi | Windows kayıt defteri (`HKCU\Software\Dort`) | Dosyaların kendisi değil, yalnız yolları |
-| Kurtarma kopyaları | `%LOCALAPPDATA%\Dort\recovery` | Çökme hâlinde belgenizi geri getirmek içindir; belge içeriğini taşır ve şifrelenmez |
+| Ayarlar, son açılan dosyaların ve son oturumda açık sekmelerin listesi | Windows kayıt defteri (`HKCU\Software\Dort`) | Dosyaların kendisi değil, yalnız yolları |
+| Kurtarma kopyaları ve yedekler | `%LOCALAPPDATA%\Dort\recovery` | Çökme hâlinde belgenizi geri getirmek içindir. `yedek` alt klasöründe, üzerine kaydettiğiniz dosyaların önceki hâli durur (dosya başına son üç). Belge içeriğini taşır ve şifrelenmez. Parolayla açılan dosyaların kurtarma kopyası alınmaz; parola diske yazılmaz |
 | Günlükler | `%LOCALAPPDATA%\Dort\logs` | Hata ayıklama kayıtları; gönderilmez |
+| Kurulum günlükleri | `%TEMP%` | Kurulumun ve eski sürümün kaldırılmasının kayıtları; gönderilmez |
 | Kişisel sözlük, kendi şablonlarınız, imza resimleri | `%APPDATA%\Dort` | |
 | Yapay zekâ bağlantıları ve API anahtarları | `%APPDATA%\Dort` | Yalnız asistanı kullanırsanız oluşur. Anahtarlar Windows'un kullanıcıya özel şifrelemesiyle (DPAPI) saklanır |
 | Web sayfası ve oyun kayıtları | `%APPDATA%\Dort\web-profile` | Açtığınız yerel HTML sayfalarının kendi kayıtları |

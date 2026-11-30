@@ -1,12 +1,16 @@
-# Dort
+# Dort Lab
 
 **Tek uygulama. Bütün belgeler.**
 
-Dort, Windows için **ücretsiz**, **internet olmadan çalışan**, yerli bir ofis programıdır. Yazı belgeleri, hesap
-tabloları, sunular, PDF'ler, LaTeX ve daha fazlası tek pencerede açılır. Microsoft Office gerekmez. Lisans anahtarı,
-hesap, abonelik ve reklam yoktur.
+Dort Lab (kısaca Dort), Windows için **ücretsiz**, **internet olmadan çalışan**, yerli bir ofis programıdır. Yazı
+belgeleri, hesap tabloları, sunular, PDF'ler, LaTeX ve daha fazlası tek pencerede açılır. Microsoft Office gerekmez.
+Lisans anahtarı, hesap, abonelik ve reklam yoktur.
 
-Geliştiren: **Enes İsa Göktaş** (bilgisayar mühendisliği öğrencisi).
+Her iş için bir uygulaması vardır: **WLab** (belge), **ExLab** (hesap tablosu), **SunLab** (sunu), **PdfLab** (PDF),
+**NotLab** (metin, Markdown, kod, LaTeX), **FotoLab** (görsel), **WebLab** (web sayfası) ve **FaturaLab** (e-Fatura).
+Hepsi aynı pencerede, sekmelerde açılır. 1.2.0'a kadar programın adı "Dort" idi.
+
+Geliştiren: **Enes İsa Göktaş ve Muhammed Emin Oğuz**.
 
 ---
 
@@ -14,37 +18,52 @@ Geliştiren: **Enes İsa Göktaş** (bilgisayar mühendisliği öğrencisi).
 
 | | |
 |---|---|
-| **Kurulum dosyası** | [**Dort-Kurulum-1.2.0.exe**](https://github.com/Enesisagoktas/Dort-indir/releases/latest/download/Dort-Kurulum-1.2.0.exe) (yaklaşık 106 MB) |
-| Sürüm | 1.2.0 (23 Kasım 2026) |
+| **Kurulum dosyası** | [**Dort-Kurulum-1.3.0.exe**](https://github.com/Enesisagoktas/Dort-indir/releases/latest/download/Dort-Kurulum-1.3.0.exe) (yaklaşık 111 MB) |
+| Sürüm | 1.3.0 (30 Kasım 2026) |
 | Sistem | Windows 10 ya da 11, 64 bit. Yaklaşık 500 MB boş disk alanı |
 | Ücret | Ücretsiz |
 
 Bütün sürümler: [Sürümler (Releases)](https://github.com/Enesisagoktas/Dort-indir/releases)
 
-> Dort'un resmî indirme adresi yalnız bu sayfadır. Başka bir yerden gelen kurulum dosyasını kullanmayın.
+> Dort Lab'ın resmî indirme adresi yalnız bu sayfadır. Başka bir yerden gelen kurulum dosyasını kullanmayın.
 
 ## Kurulum (adım adım)
 
-1. Yukarıdaki bağlantıdan **Dort-Kurulum-1.2.0.exe** dosyasını indirin.
+1. Yukarıdaki bağlantıdan **Dort-Kurulum-1.3.0.exe** dosyasını indirin.
 2. İndirilen dosyaya çift tıklayın.
 3. Windows mavi bir pencereyle **"Windows kişisel bilgisayarınızı korudu"** diyebilir. Bu, dosyanın zararlı olduğu
    anlamına gelmez: Dort'un henüz ücretli bir kod imzalama sertifikası yoktur, bu yüzden Windows yayımcıyı tanımaz.
    **Ek bilgi**'ye, sonra **Yine de çalıştır**'a tıklayın. (İsterseniz önce aşağıdaki "İndirdiğiniz dosyayı doğrulama"
    adımını uygulayın.)
-4. Kurulum dilini seçin (Türkçe ya da İngilizce) ve **İleri** deyin.
-5. Hangi dosya türlerinin Dort ile açılacağını işaretleyin. İşaretlemedikleriniz değişmez; sonradan
-   **Dosya > Seçenekler > Dosya türleri** sayfasından değiştirebilirsiniz.
-6. **Kur**'a basın. Kurulum yönetici izni istemez ve yalnız sizin kullanıcı hesabınıza kurulur.
-7. **Bitir**'e basın. "Dort'u başlat" kutusu işaretliyse Dort açılır.
+4. Kurulum dilini seçin (Türkçe ya da İngilizce) ve **Tamam** deyin.
+5. Kurulum kipini seçin:
+   - **Yalnızca geçerli kullanıcı için kurulsun** (önerilir): yönetici izni istemez; Dort Lab yalnız sizin kullanıcı
+     hesabınıza kurulur.
+   - **Tüm kullanıcılar için kurulsun**: bilgisayardaki herkes kullanabilir; Windows yönetici izni ister.
 
-**Güncelleme:** yeni sürümün kurulum dosyasını indirip aynı şekilde çalıştırın; eskisinin üzerine kurulur, ayarlarınız
-korunur.
+   Bilgisayarda Dort zaten kuruluysa bu soru çıkmaz, önceki kurulumun kipi kullanılır.
+6. Kurulum klasörü sorulursa olduğu gibi bırakıp **Sonraki** deyin.
+7. Hangi dosya türlerinin Dort Lab ile açılacağını işaretleyin; işaretlemedikleriniz değişmez. Kurulumun bu sayfasında
+   iki kutu daha vardır (ilk kurulumda ikisi de işaretli gelir): masaüstü simgesi ve Gezgin'in sağ tık > **Yeni**
+   menüsüne Dort Lab girdilerinin eklenmesi (ExLab Çalışma Sayfası, WLab Belgesi, SunLab Sunusu, NotLab Metin Belgesi).
+   Dosya türlerini ve Yeni menüsü girdilerini sonradan Dort Lab'da **Dosya > Seçenekler > Dosya türleri** sayfasından
+   değiştirebilirsiniz. Sonra **Sonraki** deyin.
+8. **Kur**'a basın. Bilgisayarda eski bir Dort sürümü varsa kurulum önce onu kaldırır (bkz. aşağıdaki "Güncelleme").
+9. **Bitti**'ye basın. "Dort Lab uygulamasını çalıştır" kutusu işaretliyse Dort Lab açılır.
 
-**Kaldırma:** Ayarlar > Uygulamalar > Yüklü uygulamalar > Dort > Kaldır. Dort'un değiştirdiği dosya türleri eski
-hâline döner. Ayarlarınız ve kişisel sözlüğünüz silinmez.
+**Güncelleme:** yeni sürümün kurulum dosyasını indirip aynı şekilde çalıştırın. Kurulum, bilgisayardaki eski Dort
+sürümünü önce kaldırır, sonra yenisini kurar. Ayarlarınız, belgeleriniz ve kişisel sözlüğünüz korunur; Dort ile
+açılmasını seçtiğiniz dosya türleri yine Dort ile açılır. Dort açıksa kurulum, kapatılsın mı diye sorar; kaydedilmemiş
+belgeleriniz için Dort ayrıca sorar. Dort kapanmazsa kurulum hiçbir şeyi değiştirmeden durur. Eski sürüm tüm
+kullanıcılar için kuruluysa Windows bir kez yönetici izni ister.
 
-> Sürüm numarası hakkında: 1.2.0 **en yeni** sürümdür. Daha önce elden dağıtılmış 2.0.0 ve 2.1.0 numaralı deneme
-> kurulumları eskidir; numaralandırma yeniden başlatılmıştır.
+**Kaldırma:** Ayarlar > Uygulamalar > Yüklü uygulamalar > Dort Lab > Kaldır. Dort'un değiştirdiği dosya türleri eski
+hâline döner, Gezgin'in Yeni menüsündeki Dort Lab girdileri silinir. Dort Lab tüm kullanıcılar için kurulduysa bu
+girdiler menüde kalabilir; tıklanınca dosya oluşmaz. Ayarlarınız ve kişisel sözlüğünüz silinmez.
+
+> Sürüm numarası hakkında: 1.3.0 **en yeni** sürümdür. Daha önce elden dağıtılmış 2.0.0 ve 2.1.0 numaralı deneme
+> kurulumları eskidir; numaralandırma yeniden başlatılmıştır. Bunlardan biri kuruluysa 1.3.0'ın kurulumu önce onu
+> kaldırır.
 
 ### İndirdiğiniz dosyayı doğrulama (isteğe bağlı)
 
@@ -54,13 +73,13 @@ Her sürümün yanında bir `.sha256` dosyası bulunur. İndirdiğiniz dosyanın
 2. Şu komutu, dosyayı indirdiğiniz klasörde çalıştırın:
 
    ```powershell
-   Get-FileHash .\Dort-Kurulum-1.2.0.exe -Algorithm SHA256
+   Get-FileHash .\Dort-Kurulum-1.3.0.exe -Algorithm SHA256
    ```
 
 3. Çıkan değer aşağıdakiyle aynı olmalıdır (büyük küçük harf fark etmez):
 
    ```
-   8372efa782bd1dd9652100f7e1e711e292336be00f2722cc321287c0249aab1b
+   eb4bb29a0f172ad6d21334cd9114d078722bd164a9f7265c77a65fda32bc3820
    ```
 
 Değer farklıysa dosyayı çalıştırmayın ve yeniden bu sayfadan indirin.
@@ -71,19 +90,20 @@ Değer farklıysa dosyayı çalıştırmayın ve yeniden bu sayfadan indirin.
 
 | Dosya | Ne yapabilirsiniz |
 |---|---|
-| Word belgeleri (`.docx`, `.doc`, `.rtf`, `.odt`) | Yazma, düzenleme, kaydetme; tablo, resim, üst ve alt bilgi, içindekiler; PDF'e aktarma |
-| Excel tabloları (`.xlsx`, `.xlsm`, `.csv`) | Düzenleme ve kaydetme; 200'den fazla işlev (Türkçe adlarıyla), sıralama, süzme. `.xls` açılır, `.xlsx` olarak kaydedilir |
-| PowerPoint sunuları (`.pptx`, `.ppsx`) | Açma, metinleri ve notları düzenleme, slayt ekleme ve sıralama; slayt gösterisi ve sunucu görünümü |
-| PDF | Okuma, arama; açıklama ve vurgu, form doldurma; sayfaları birleştirme, bölme, döndürme; karartma, filigran, küçültme |
-| LaTeX (`.tex`) | Yazarken yanda sayfa önizlemesi (Dort'un kendi dönüştürücüsü), hata listesi, PDF'e aktarma |
-| Markdown, düz metin, kod dosyaları | Düzenleme; Markdown için canlı önizleme |
-| Web sayfaları (`.html`) | Görüntüleme ve kaynak kodunu düzenleme; internet varsayılan olarak kapalıdır |
-| UYAP belgeleri (`.udf`) | Açma; Word ya da PDF olarak kaydetme |
-| e-Fatura, e-Arşiv, e-İrsaliye (UBL-TR `.xml`) | Okunur görünüm, toplam denetimi, PDF olarak kaydetme |
-| Görseller (`.png`, `.jpg`, `.webp` ...) | Görüntüleme; kırpma, boyutlandırma, döndürme |
+| **WLab**: Word belgeleri (`.docx`, `.doc`, `.rtf`, `.odt`) | Yazma, düzenleme, kaydetme; tablo, resim, üst ve alt bilgi, içindekiler, açıklamalar (yorumlar); PDF'e aktarma |
+| **ExLab**: Excel tabloları (`.xlsx`, `.xlsm`, `.csv`) | Düzenleme ve kaydetme; 200'den fazla işlev (Türkçe adlarıyla), sıralama, süzme, koşullu biçimlendirme, veri doğrulama, notlar ve köprüler. `.xls` açılır, `.xlsx` olarak kaydedilir |
+| **SunLab**: PowerPoint sunuları (`.pptx`, `.ppsx`) | Açma, metinleri ve notları düzenleme, metin kutusu ekleme, şekilleri taşıma ve boyutlandırma, slayt ekleme ve sıralama; slayt gösterisi ve sunucu görünümü |
+| **PdfLab**: PDF | Okuma, arama; metni düzenleme, metin kutusu, resim ve şekil ekleme; açıklama ve vurgu, form doldurma; sayfaları birleştirme, bölme, döndürme; karartma, filigran, küçültme |
+| **NotLab**: LaTeX (`.tex`) | Yazarken yanda sayfa önizlemesi (Dort'un kendi dönüştürücüsü), hata listesi, PDF'e aktarma |
+| **NotLab**: Markdown, düz metin, kod dosyaları | Düzenleme; Markdown için canlı önizleme, HTML ya da Word olarak dışa aktarma |
+| **WebLab**: Web sayfaları (`.html`) | Görüntüleme ve kaynak kodunu düzenleme; internet varsayılan olarak kapalıdır |
+| **WLab**: UYAP belgeleri (`.udf`) | Açma; Word ya da PDF olarak kaydetme |
+| **FaturaLab**: e-Fatura, e-Arşiv, e-İrsaliye (UBL-TR `.xml`) | Okunur görünüm, toplam denetimi, PDF olarak kaydetme; ZIP içindeki faturayı ve faturaya gömülü ekleri açma |
+| **FotoLab**: Görseller (`.png`, `.jpg`, `.webp` ...) | Görüntüleme ve slayt gösterisi; kırpma, boyutlandırma, döndürme; PDF'e aktarma |
 
 Ayrıca: Türkçe ve İngilizce arayüz, açık ve koyu tema, Türkçe yazım denetimi, resmî yazı ve dilekçe şablonları,
-"tutarı yazıyla" ekleme, belge karşılaştırma, otomatik kurtarma.
+"tutarı yazıyla" ekleme, belge karşılaştırma, otomatik kurtarma, parolalı Word, Excel ve PowerPoint dosyalarını açma
+ve parolayla kaydetme, önceki oturumun sekmelerini geri açma, değiştirilebilir klavye kısayolları.
 
 ### Bilmeniz gereken sınırlar
 
@@ -93,8 +113,11 @@ Dort dürüst olmayı tercih eder; şunlar **yoktur** ya da sınırlıdır:
 - Hesap tablosunda grafik ve özet tablo oluşturulamaz; dosyadaki grafikler gösterilir ve korunur.
 - Sunularda şekil çizme, animasyon, ses ve video yoktur.
 - PDF'te metin tanıma (OCR) ve e-imza yoktur.
+- PDF'te metin düzenleme sınırlıdır: dönmüş metinde yalnız tek satır düzenlenir. **Beyaz Kutu** yalnız örter, altındakini
+  silmez; gizli bilgiyi silmek için **Karart**'ı kullanın.
 - LaTeX önizlemesi tam bir TeX motoru değildir; TikZ çizimleri gösterilmez.
-- Eski PowerPoint (`.ppt`) ve OpenDocument tablo (`.ods`) dosyaları açılmaz.
+- Eski PowerPoint (`.ppt`) ve OpenDocument tablo (`.ods`) dosyaları açılmaz. Parolalı `.doc`, `.xls` (eski Word ve
+  Excel biçimleri) ve `.odt` dosyaları da açılmaz.
 - Belgede "değişiklikleri izle" kipi ve dipnot ekleme yoktur (var olan izlenen değişiklikler gösterilir, kabul ya da reddedilir).
 
 ---
@@ -120,7 +143,9 @@ Dort dürüst olmayı tercih eder; şunlar **yoktur** ya da sınırlıdır:
 - Dort her açılışta kendi program dosyalarının yayımlanan özgün dosyalar olduğunu denetler; değiştirilmiş bir kopya
   uyarı verir.
 - Her sürüm yayımlanmadan önce Microsoft Defender ile taranır.
-- Program paketlenmiş ya da gizlenmiş değildir, yönetici yetkisi istemez, Windows ile birlikte başlamaz.
+- Program paketlenmiş ya da gizlenmiş değildir, yönetici yetkisi istemez, Windows ile birlikte başlamaz. Kurulum yalnız
+  tüm kullanıcılar için yapılırken yönetici izni ister: "Tüm kullanıcılar için" seçildiğinde ya da Dort daha önce
+  tüm kullanıcılar için kurulduysa.
 - Sınır: kod imzalama sertifikası olmadığı için Windows yayımcıyı "bilinmiyor" gösterir. Bu yüzden dosyayı yalnız bu
   sayfadan indirin ve isterseniz SHA-256 değerini karşılaştırın.
 
