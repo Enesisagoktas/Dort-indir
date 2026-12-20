@@ -1,11 +1,65 @@
 # Sürüm Notları
 
+## Dort Lab 1.5.0 (20 Aralık 2026)
+
+İki yeni uygulama ve PDF sürümü: ProjectLab ile proje planı, VisLab ile diyagram çizilir; PdfLab'da metin sayfanın
+üstünde düzenlenir ve PDF başka biçimlere çevrilir. 1.4.0 yayımlanmadı; bu sürüm 1.3.0'dan beri yapılan her şeyi içerir.
+
+> 1.5.0 en yeni sürümdür.
+
+**Genel**
+- Yeni logo ve uygulama simgeleri: sade, çizgili bir tasarım.
+- Başlangıç ekranına ProjectLab ve VisLab kutucukları, Gezgin'in Yeni menüsüne yeni girdiler eklendi.
+- WLab durum çubuğunda sayfa sayısı ve sözcük sayacı var.
+- Asistanda "Belge içeriğini gönderme" anahtarı: açıkken belgeden türeyen hiçbir şey sağlayıcıya gitmez. Yazdığınız
+  iletiler yine sağlayıcıya gider.
+- WLab, ExLab, SunLab ve PdfLab dört tur taranıp veri kaybettiren ve yanlış sonuç veren onlarca hata düzeltildi.
+
+**Uygulamalar**
+- ProjectLab: solda görev tablosu, sağda Gantt şeması. Görevler bağlanır, kaynak atanır; tarihler, kritik yol ve maliyet
+  hesaplanır. Görünümler: Gantt Şeması, Görev Sayfası, Takvim, Ağ Diyagramı, Zaman Çizelgesi, Görev ve Kaynak
+  Kullanımı. Kendi biçimi `.plab`; Microsoft Project XML açılır ve kaydedilir; Excel, CSV ve PDF'e aktarılır.
+- VisLab: akış şeması, organizasyon şeması, kulvarlı süreç, BPMN, UML, ağ ve basit kat planı kitaplıkları;
+  otomatik yönlendirmeli bağlayıcılar, katmanlar, temalar, çizim ölçeği. Kendi biçimi `.vislab`; Visio `.vsdx` açılır ve
+  kaydedilir, draw.io `.drawio` açılır; PDF, PNG ve SVG olarak kaydedilir.
+- PdfLab: Metni Düzenle kipinde yazılar taranır ve çerçevelenir; kutu açılmadan, yazının kendi boyu ve
+  rengiyle sayfanın üstünde yazarsınız. Sağda biçim bölmesi vardır; blok taşınır, resim seçilip taşınır ya da
+  değiştirilir, boş yere tıklayınca yeni metin bloğu açılır. Eski "Düzenle" düğmesinin adı "Açıklama ve Sayfa" oldu.
+- PDF'ten dönüştürme: Word (`.docx`, `.doc`, `.rtf`, `.odt`, HTML ve başka biçimler), Excel (`.xlsx`, `.csv`), PowerPoint,
+  resim (PNG, JPEG, TIFF ve diğerleri), EPUB ve PDF/A. PdfLab'da yeni Dönüştür sekmesi, Toplu Dönüştür ve ExLab'da
+  Veri > PDF'ten ile yapılır; uzun işte ilerleme gösterilir ve iptal edilebilir.
+- WLab: dipnot ve sonnot, 12 tablo stili, paragraf ve sayfa kenarlığı, filigran, yer işareti.
+- ExLab: yüzden fazla yeni işlev (istatistik, finans, tarih, metin, matris, LAMBDA ve MAP dahil), parolalı sayfa ve
+  kitap koruma, 3B başvuru, Ad Yöneticisi.
+- SunLab: şekil, çizgi ve ok çizme; şekil kopyala, kes, yapıştır; köprü; slayt boyutu, altbilgi, numara ve tarih;
+  resim kırpma; slayt geçişleri gösteride oynar.
+- FotoLab: parlaklık, karşıtlık, doygunluk, sıcaklık, keskinlik; Gri Tonlama, Sepya, Negatif.
+- Ayrıntılı tablo: [README](README.md#neler-yapabilir).
+
+**Düzeltmeler**
+- WLab: metin kutusu düzenlenirken Kaydet ya da Kapat yazılan metni kaybediyordu; biçimlendirmeyi temizleme resim,
+  köprü ve dipnot başvurularını siliyordu; içerik denetimleri ve eski form alanları kayıtta bozuluyordu.
+- ExLab: süzülmüş tabloda Delete, Ctrl+D ve Kopyala gizli satırları da etkiliyordu; tablo kesip yapıştırınca formüller
+  bozuluyordu; şeritteki bazı menü düğmeleri devre dışı kalıyordu.
+- SunLab: slayt kes-yapıştır SmartArt'ı ve animasyonları siliyordu; grubu döndürmek ekranda bir şey değiştirmiyordu.
+- PdfLab: Parola ile Koru bazı PDF'lerde kaydetmiyordu; form doldurmak dosyayı her kayıtta büyütüyordu; PDF'i
+  Küçült satır içi resimleri siliyordu.
+
+**Bilinen sınırlar**
+- Yalnız Windows için yayımlanır; macOS sürümü yoktur.
+- Bu sürümde eklenen özelliklerin yazdığı dosyalar (Office, PDF/A, Visio, Microsoft Project) gerçek Word, Excel,
+  PowerPoint, Acrobat, Visio ya da Microsoft Project ile henüz denenmedi; önemli bir dosyayı göndermeden önce, olanağınız
+  varsa o programda bir kez açın.
+- PDF'te metin tanıma (OCR) yoktur: taranmış sayfa düzenlenemez, Word'e ve PowerPoint'e resim olarak gelir. Word çıktısı
+  akışlı bir belgedir; sayfa düzeni olduğu gibi korunmayabilir. Düzenlenen metin PDF'in gömülü yazı tipiyle değil,
+  bilgisayardaki eşlenen yazı tipiyle yazılır.
+- ProjectLab `.mpp` açmaz; VisLab eski `.vsd` biçimini açmaz.
+- Diğer sınırlar: [README](README.md#bilmeniz-gereken-sınırlar).
+
 ## Dort Lab 1.3.0 (30 Kasım 2026)
 
 Kullanım kolaylığı sürümü: Word, Excel, PowerPoint ya da bir PDF okuyucudan gelen birinin aradığı kısayollar, sağ tık
 menüleri, sorular ve kayıp önleyici korumalar eklendi.
-
-> 1.3.0 en yeni sürümdür.
 
 **Genel**
 - Programın adı **Dort Lab** oldu. Her dosya türünün kendi uygulaması vardır: WLab (belge), ExLab (hesap tablosu),
