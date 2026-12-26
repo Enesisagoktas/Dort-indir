@@ -19,9 +19,9 @@ Geliştiren: **Enes İsa Göktaş ve Muhammed Emin Oğuz**.
 
 | | |
 |---|---|
-| **Kurulum dosyası** | [**Dort-Kurulum-1.5.0.exe**](https://github.com/Enesisagoktas/Dort-indir/releases/latest/download/Dort-Kurulum-1.5.0.exe) (yaklaşık 126 MB) |
-| Sürüm | 1.5.0 (20 Aralık 2026) |
-| Sistem | Windows 10 ya da 11, 64 bit. Yaklaşık 500 MB boş disk alanı |
+| **Kurulum dosyası** | [**Dort-Kurulum-1.6.0.exe**](https://github.com/Enesisagoktas/Dort-indir/releases/latest/download/Dort-Kurulum-1.6.0.exe) (yaklaşık 141 MB) |
+| Sürüm | 1.6.0 (26 Aralık 2026) |
+| Sistem | Windows 10 ya da 11, 64 bit. Yaklaşık 600 MB boş disk alanı |
 | Ücret | Ücretsiz |
 
 Bütün sürümler: [Sürümler (Releases)](https://github.com/Enesisagoktas/Dort-indir/releases)
@@ -30,7 +30,7 @@ Bütün sürümler: [Sürümler (Releases)](https://github.com/Enesisagoktas/Dor
 
 ## Kurulum (adım adım)
 
-1. Yukarıdaki bağlantıdan **Dort-Kurulum-1.5.0.exe** dosyasını indirin.
+1. Yukarıdaki bağlantıdan **Dort-Kurulum-1.6.0.exe** dosyasını indirin.
 2. İndirilen dosyaya çift tıklayın.
 3. Windows mavi bir pencereyle **"Windows kişisel bilgisayarınızı korudu"** diyebilir. Bu, dosyanın zararlı olduğu
    anlamına gelmez: Dort'un henüz ücretli bir kod imzalama sertifikası yoktur, bu yüzden Windows yayımcıyı tanımaz.
@@ -62,8 +62,8 @@ kullanıcılar için kuruluysa Windows bir kez yönetici izni ister.
 hâline döner, Gezgin'in Yeni menüsündeki Dort Lab girdileri silinir. Kurulumu başka bir yönetici hesabının
 parolasıyla yaptıysanız bu girdiler menüde kalabilir; tıklanınca dosya oluşmaz. Ayarlarınız ve kişisel sözlüğünüz silinmez.
 
-> Sürüm numarası hakkında: 1.5.0 **en yeni** sürümdür. Daha önce elden dağıtılmış 2.0.0 ve 2.1.0 numaralı deneme
-> kurulumları eskidir; numaralandırma yeniden başlatılmıştır. Bunlardan biri kuruluysa 1.5.0'ın kurulumu önce onu
+> Sürüm numarası hakkında: 1.6.0 **en yeni** sürümdür. Daha önce elden dağıtılmış 2.0.0 ve 2.1.0 numaralı deneme
+> kurulumları eskidir; numaralandırma yeniden başlatılmıştır. Bunlardan biri kuruluysa 1.6.0'ın kurulumu önce onu
 > kaldırır.
 
 ### İndirdiğiniz dosyayı doğrulama (isteğe bağlı)
@@ -74,13 +74,13 @@ Her sürümün yanında bir `.sha256` dosyası bulunur. İndirdiğiniz dosyanın
 2. Şu komutu, dosyayı indirdiğiniz klasörde çalıştırın:
 
    ```powershell
-   Get-FileHash .\Dort-Kurulum-1.5.0.exe -Algorithm SHA256
+   Get-FileHash .\Dort-Kurulum-1.6.0.exe -Algorithm SHA256
    ```
 
 3. Çıkan değer aşağıdakiyle aynı olmalıdır (büyük küçük harf fark etmez):
 
    ```
-   ff1848eef27d82e90351f8020397a04077f59c7d6bb88ddcc96375d8232cac79
+   2b733445f94ff999564d7a011f8bd2cbdf55d60790dbaad7ddb0072bdd966da5
    ```
 
 Değer farklıysa dosyayı çalıştırmayın ve yeniden bu sayfadan indirin.
@@ -91,18 +91,18 @@ Değer farklıysa dosyayı çalıştırmayın ve yeniden bu sayfadan indirin.
 
 | Dosya | Ne yapabilirsiniz |
 |---|---|
-| **WLab**: Word belgeleri (`.docx`, `.doc`, `.rtf`, `.odt`) | Yazma, düzenleme, kaydetme; tablo ve tablo stilleri, resim, üst ve alt bilgi, içindekiler, açıklamalar (yorumlar), dipnot ve sonnot, filigran; PDF'e aktarma |
-| **ExLab**: Excel tabloları (`.xlsx`, `.xlsm`, `.csv`) | Düzenleme ve kaydetme; 200'den fazla işlev (Türkçe adlarıyla), sıralama, süzme, koşullu biçimlendirme, veri doğrulama, notlar ve köprüler, sayfa ve kitap koruma. `.xls` açılır, `.xlsx` olarak kaydedilir |
-| **SunLab**: PowerPoint sunuları (`.pptx`, `.ppsx`) | Açma, metinleri ve notları düzenleme, metin kutusu ekleme, şekil, çizgi ve ok çizme, şekilleri taşıma ve boyutlandırma, köprü, slayt ekleme ve sıralama; slayt gösterisi ve sunucu görünümü |
-| **PdfLab**: PDF | Okuma, arama; metni sayfanın üstünde yerinde düzenleme, metin kutusu, resim ve şekil ekleme; açıklama ve vurgu, form doldurma; sayfaları birleştirme, bölme, döndürme; karartma, filigran, küçültme; Word, Excel, PowerPoint, resim, EPUB ve PDF/A'ya dönüştürme |
+| **WLab**: Word belgeleri (`.docx`, `.doc`, `.rtf`, `.odt`) | Yazma, düzenleme, kaydetme; tablo ve tablo stilleri, resim, üst ve alt bilgi, içindekiler, açıklamalar (yorumlar), değişiklik izleme, dipnot ve sonnot, filigran; PDF'e aktarma |
+| **ExLab**: Excel tabloları (`.xlsx`, `.xlsm`, `.csv`) | Düzenleme ve kaydetme; 400'den fazla işlev (Türkçe adlarıyla), grafik, özet tablo, sıralama, süzme, koşullu biçimlendirme, veri doğrulama, notlar ve köprüler, sayfa ve kitap koruma. `.xls` açılır, `.xlsx` olarak kaydedilir |
+| **SunLab**: PowerPoint sunuları (`.pptx`, `.ppsx`) | Açma, metinleri ve notları düzenleme, metin kutusu ekleme, şekil, çizgi ve ok çizme, şekilleri taşıma ve boyutlandırma, grafik, köprü, slayt ekleme ve sıralama; slayt gösterisi ve sunucu görünümü |
+| **PdfLab**: PDF | Okuma, arama; metni sayfanın üstünde yerinde düzenleme, metin kutusu, resim ve şekil ekleme; açıklama ve vurgu, form doldurma; bütün sayfaları tek ızgarada taşıma, döndürme, silme; PDF birleştirme ve bölme; karartma, filigran, küçültme; Word, Excel, PowerPoint, resim, EPUB ve PDF/A'ya dönüştürme |
 | **ProjectLab**: Proje planları (`.plab`, Microsoft Project `.xml`) | Görev tablosu ve Gantt şeması; görevleri bağlama, kaynak atama; başlangıç ve bitiş tarihlerini, kritik yolu ve maliyeti hesaplama; Excel, CSV ve PDF'e aktarma |
-| **VisLab**: Diyagramlar (`.vislab`, Visio `.vsdx`, draw.io `.drawio`) | Akış şeması, organizasyon şeması, BPMN, UML ve ağ çizimi; bağlayıcılar, katmanlar, çizim ölçeği; PDF, PNG ve SVG olarak kaydetme |
+| **VisLab**: Diyagramlar (`.vislab`, Visio `.vsdx`, draw.io `.drawio`) | Akış şeması, organizasyon şeması, BPMN, UML ve ağ çizimi; bağlayıcılar, katmanlar, çizim ölçeği; PDF, PNG, SVG ve draw.io olarak kaydetme |
 | **NotLab**: LaTeX (`.tex`) | Yazarken yanda sayfa önizlemesi (Dort'un kendi dönüştürücüsü), hata listesi, PDF'e aktarma |
 | **NotLab**: Markdown, düz metin, kod dosyaları | Düzenleme; Markdown için canlı önizleme, HTML ya da Word olarak dışa aktarma |
 | **WebLab**: Web sayfaları (`.html`) | Görüntüleme ve kaynak kodunu düzenleme; internet varsayılan olarak kapalıdır |
 | **WLab**: UYAP belgeleri (`.udf`) | Açma; Word ya da PDF olarak kaydetme |
 | **FaturaLab**: e-Fatura, e-Arşiv, e-İrsaliye (UBL-TR `.xml`) | Okunur görünüm, toplam denetimi, PDF olarak kaydetme; ZIP içindeki faturayı ve faturaya gömülü ekleri açma |
-| **FotoLab**: Görseller (`.png`, `.jpg`, `.webp` ...) | Görüntüleme ve slayt gösterisi; kırpma, boyutlandırma, döndürme; PDF'e aktarma |
+| **FotoLab**: Görseller (`.png`, `.jpg`, `.webp`, iPhone `.heic`, `.avif`, RAW ...) | Görüntüleme ve slayt gösterisi; kırpma, boyutlandırma, döndürme, renk ayarı, üstüne işaretleme; başka resim biçimine ve PDF'e aktarma |
 
 Ayrıca: Türkçe ve İngilizce arayüz, açık ve koyu tema, Türkçe yazım denetimi, resmî yazı ve dilekçe şablonları,
 "tutarı yazıyla" ekleme, belge karşılaştırma, otomatik kurtarma, parolalı Word, Excel ve PowerPoint dosyalarını açma
@@ -113,8 +113,9 @@ ve parolayla kaydetme, önceki oturumun sekmelerini geri açma, değiştirilebil
 Dort dürüst olmayı tercih eder; şunlar **yoktur** ya da sınırlıdır:
 
 - Makrolar çalıştırılmaz (dosyada saklanır).
-- Hesap tablosunda grafik ve özet tablo oluşturulamaz; dosyadaki grafikler gösterilir ve korunur.
-- Sunularda animasyon, ses ve video yoktur; slayt geçişi gösteride oynar ama düzenlenemez.
+- Hesap tablosunda başka programın çizdiği grafiklerin içeriği değiştirilemez; gösterilir ve korunur. Dort'ta kurulan özet tablo,
+  dosya kapatılıp yeniden açılınca yenilenemez.
+- Sunularda animasyon, ses ve video yoktur; dosyada varsa korunur.
 - PDF'te metin tanıma (OCR) ve e-imza yoktur.
 - PDF'te metin düzenleme sınırlıdır: dönmüş metinde yalnız tek satır düzenlenir. **Beyaz Kutu** yalnız örter, altındakini
   silmez; gizli bilgiyi silmek için **Karart**'ı kullanın. Düzenlemeden önceki metin, ilk kayıttaki yedekte ve eski
@@ -127,14 +128,14 @@ Dort dürüst olmayı tercih eder; şunlar **yoktur** ya da sınırlıdır:
 - ProjectLab `.mpp` dosyasını açmaz ve kaydetmez; değişim biçimi Microsoft Project XML'dir. Görev bölme, birden çok
   temel çizgi, proje şablonları ve çoklu proje yoktur; Excel ve CSV yalnız dışa aktarılır.
 - VisLab eski ikili Visio biçimini (`.vsd`) açmaz. Veri grafikleri, dış veri bağlantıları, makrolar ve yorumlar yoktur.
-- Bu sürümde eklenen özelliklerin yazdığı dosyalar (Office, PDF/A, Visio, Microsoft Project) gerçek Word, Excel,
+- Dort'un yazdığı dosyalar (Office, PDF/A, Visio, Microsoft Project) gerçek Word, Excel,
   PowerPoint, Acrobat, Visio ya da Microsoft Project ile henüz denenmedi. Önemli bir dosyayı başkasına göndermeden önce,
   olanağınız varsa o programda bir kez açıp deneyin.
 - Yalnız Windows için yayımlanır; macOS sürümü yoktur.
 - LaTeX önizlemesi tam bir TeX motoru değildir; TikZ çizimleri gösterilmez.
 - Eski PowerPoint (`.ppt`) ve OpenDocument tablo (`.ods`) dosyaları açılmaz. Parolalı `.doc`, `.xls` (eski Word ve
   Excel biçimleri) ve `.odt` dosyaları da açılmaz.
-- Belgede "değişiklikleri izle" kipi yoktur (var olan izlenen değişiklikler gösterilir, kabul ya da reddedilir).
+- iPhone (HEIC), AVIF ve RAW fotoğrafların bir bölümü Windows'un kendi bileşenlerini ister; eksikse Dort adını söyler.
 
 ---
 

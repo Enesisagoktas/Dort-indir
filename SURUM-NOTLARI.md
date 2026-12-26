@@ -1,11 +1,50 @@
 # Sürüm Notları
 
+## Dort Lab 1.6.0 (26 Aralık 2026)
+
+Kullanım kolaylığı ve düzeltme sürümü: PDF düzenleme ve dönüştürme yenilendi, koyu tema ve üst bar baştan yapıldı, on uygulama
+tek tek taranıp yüzlerce hata düzeltildi.
+
+> 1.6.0 en yeni sürümdür.
+
+**Genel**
+- Yeni üst bar: her düğmenin simgesi var, önemliler büyük, ötekiler üst üste. 1366 piksel genişliğe sığar.
+- Koyu temada kâğıt siyah, yazı beyazdır; dosya, PDF ve baskı değişmez. Tema Dosya > Seçenekler'de seçilir.
+- Sade yazdırma penceresi: solda birkaç ayar, sağda önizleme.
+- "PDF'e Dönüştür" düğmesi PdfLab dışında her uygulamada vardır; okundan öbür biçimler seçilir.
+- Komut arama (Ctrl+K) yarım sözcükte de aranan komutu bulur.
+- Az bellekli bilgisayarda önbellekler kendiliğinden küçülür.
+
+**Uygulamalar**
+- PdfLab: 1.5.0'ın reddettiği birçok PDF artık düzenlenir. "Sayfaları Düzenle" bütün sayfaları tek ızgarada gösterir: sürükleyip
+  taşıyın, köşesinden döndürün, araya PDF ekleyin. "PDF Birleştir" PDF, JPG ve PNG dosyalarını tek PDF yapar.
+- PDF'ten Word'e, Excel'e ve PowerPoint'e dönüştürme yenilendi; sonuç geri okunur, eksik metin varsa söylenir.
+- WLab: değişiklik izleme metin kutularında da çalışır; hücre içinde dokuz hizalama; web'den ve Excel'den tablo yapıştırma.
+- ExLab: 100 yeni işlev; dosyadaki grafik ve resimler taşınır, boyutlanır; formüllü koşullu biçim.
+- SunLab: grafik verisi pencereden düzenlenir; bölümler, sürekli döngü, prova süreleri.
+- ProjectLab: başlangıç ve bitişi yazınca süre hesaplanır. VisLab: kutu yazısıyla büyür, komşular yer açar.
+- FotoLab: iPhone fotoğrafı (HEIC), AVIF ve RAW açılır; ok, kutu, yazı ve bulanıklaştırmayla işaretleme.
+- NotLab: klasörde arama. WebLab: koyu sayfa, tek dosya kaydetme. FaturaLab: klasördeki faturaların listesi.
+
+**Düzeltmeler**
+- PDF'ten dönüşen belge açılırken, hücre birleştirirken, belge karşılaştırırken ve tema değişirken görülen kapanmalar.
+- Resmi silip geri alınca resmin dosyadan kaybolması; birleştirilmiş mektuplarda dipnotların karışması; metin kutusunda Tümünü
+  Seç ve Kes'in bütün belgeyi silmesi.
+- Zip'ten açılan dosyanın geçici klasöre kaydedilip silinmesi.
+- ExLab'da yanlış hesaplayan işlevler; süzülmüş listede satır silerken donma.
+
+**Bilinen sınırlar**
+- Yalnız Windows için yayımlanır; macOS sürümü yoktur.
+- Dort'un yazdığı dosyalar gerçek Word, Excel, PowerPoint, Acrobat, Visio ya da Microsoft Project ile henüz denenmedi; önemli bir
+  dosyayı göndermeden önce, olanağınız varsa o programda bir kez açın.
+- PDF'te metin tanıma (OCR) yoktur. Kart ve kutularla kurulmuş PDF sayfaları dönüştürünce dağılabilir; sonucu kaynakla karşılaştırın.
+- PDF'ten dönüştürme 1.5.0'dan yavaştır, çünkü sonucu denetler.
+- Diğer sınırlar: [README](README.md#bilmeniz-gereken-sınırlar).
+
 ## Dort Lab 1.5.0 (20 Aralık 2026)
 
 İki yeni uygulama ve PDF sürümü: ProjectLab ile proje planı, VisLab ile diyagram çizilir; PdfLab'da metin sayfanın
 üstünde düzenlenir ve PDF başka biçimlere çevrilir. 1.4.0 yayımlanmadı; bu sürüm 1.3.0'dan beri yapılan her şeyi içerir.
-
-> 1.5.0 en yeni sürümdür.
 
 **Genel**
 - Yeni logo ve uygulama simgeleri: sade, çizgili bir tasarım.
