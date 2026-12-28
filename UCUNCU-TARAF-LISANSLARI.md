@@ -1,6 +1,6 @@
 # Üçüncü Taraf Bileşenler ve Lisansları
 
-Dort Lab 1.6.0'ın kurulum dosyası, aşağıdaki açık kaynak bileşenleri içerir. Her bileşen kendi lisansına tabidir; lisans
+Dort Lab 1.6.1'in kurulum dosyası, aşağıdaki açık kaynak bileşenleri içerir. Her bileşen kendi lisansına tabidir; lisans
 metinlerine ve kaynak kodlarına verilen bağlantılardan ulaşabilirsiniz. Dort'un kendi kodu bu lisansların kapsamında
 değildir (bkz. [Kullanım koşulları](KULLANIM-KOSULLARI.md)).
 

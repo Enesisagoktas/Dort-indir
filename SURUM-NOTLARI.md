@@ -1,11 +1,34 @@
 # Sürüm Notları
 
+## Dort Lab 1.6.1 (28 Aralık 2026)
+
+IEEE makale ve tez şablonları, denklem ve uzaktan güncelleme sürümü; on uygulama bir kez daha tarandı, bulunan hatalar düzeltildi.
+
+> 1.6.1 en yeni sürümdür.
+
+**Uzaktan güncelleme**
+- Dort günde bir kez bu sayfaya bakar; yeni sürüm varsa pencerenin üstünde "Güncelle" çıkar. İndirme, imza denetimi ve kurulum
+  programın içinden yapılır. Hakkında penceresinden kapatılır.
+- 1.6.0 ve öncesi bunu yapamaz: 1.6.1'i bir kez elle kurun, sonrakiler programın içinden gelir.
+
+**IEEE ve tez**
+- WLab'da sekiz IEEE şablonu: makale, bildiri, dergi makalesi, tez, proje raporu, SRS, SDD ve test planı. NotLab'da beş LaTeX şablonu.
+- Başlık, tablo, şekil, denklem ve kaynak numaraları IEEE biçiminde kendiliğinden verilir. BibTeX'ten kaynak alınır, birden çok
+  kaynak birlikte anılır.
+- Denklem (Ekle > Denklem): LaTeX yazımıyla girilir, Word dosyasına Word'ün kendi denklemi olarak yazılır.
+- Büyük Baş Harf (Ekle). Sayfayı ya da seçili metni iki, üç sütuna bölme Düzen > Sütunlar'dadır.
+
+**Düzeltmeler**
+- PdfLab: birleştirilen, bölünen PDF'te içindekiler bağlantıları doğru sayfaya gider; kağıda iki yatay sayfa alt alta, büyük basılır.
+- ExLab: "Tümünü değiştir" sayının görünmeyen basamaklarını silmez; birleşik hücreli web tablosu yanlış sütuna kaymaz.
+- WLab: webden ve Word'den yapıştırılan yazı kaydedilip açılınca değişmez; Türkçe IEEE kaynakçası yazarları "ve" ile bağlar.
+- NotLab: algoritma ya da kod listesi içeren LaTeX dosyasının önizlemesi boş kalmaz. FaturaLab: PDF yazılamazsa uyarır.
+- Kurulumun ilk sayfası kullanım koşullarıdır; lisans metinleri Hakkında > Lisanslar'dadır.
+
 ## Dort Lab 1.6.0 (26 Aralık 2026)
 
 Kullanım kolaylığı ve düzeltme sürümü: PDF düzenleme ve dönüştürme yenilendi, koyu tema ve üst bar baştan yapıldı, on uygulama
 tek tek taranıp yüzlerce hata düzeltildi.
-
-> 1.6.0 en yeni sürümdür.
 
 **Genel**
 - Yeni üst bar: her düğmenin simgesi var, önemliler büyük, ötekiler üst üste. 1366 piksel genişliğe sığar.

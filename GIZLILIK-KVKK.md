@@ -1,6 +1,6 @@
 # Gizlilik ve KVKK Bilgilendirmesi
 
-Son güncelleme: 30 Kasım 2026 · Dort Lab 1.3.0
+Son güncelleme: 28 Aralık 2026 · Dort Lab 1.6.1
 
 Bu metin, Dort'u indiren ve kullanan kişileri 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında
 bilgilendirmek için hazırlanmıştır. Kısa özeti şudur: **Dort sizden kişisel veri toplamaz.** Program bilgisayarınızda
@@ -21,10 +21,10 @@ Hiçbirini. Dort'ta şunlar **yoktur**:
 - Kullanıcı hesabı, kayıt ya da etkinleştirme
 - Kullanım istatistiği (telemetri)
 - Hata ya da çökme raporu gönderimi
-- Güncelleme denetimi
 - Reklam ve izleme
 
-Program kendiliğinden internete bağlanmaz. Bu nedenle geliştirici, Dort'u kullanırken oluşturduğunuz ya da açtığınız
+Program kendiliğinden yalnız yeni sürüm çıkıp çıkmadığına bakmak için internete bağlanır (4. bölüm, 1. madde); bu sırada
+belgeleriniz, ayarlarınız ya da sizi tanıtan bir bilgi gönderilmez. Bu nedenle geliştirici, Dort'u kullanırken oluşturduğunuz ya da açtığınız
 hiçbir bilgiye erişemez ve bu bilgiler bakımından kişisel veri işlememektedir.
 
 ## 3. Bilgisayarınızda saklananlar
@@ -37,6 +37,7 @@ gönderilmez; dilediğiniz zaman silebilirsiniz.
 | Ayarlar, son açılan dosyaların ve son oturumda açık sekmelerin listesi | Windows kayıt defteri (`HKCU\Software\Dort`) | Dosyaların kendisi değil, yalnız yolları |
 | Kurtarma kopyaları ve yedekler | `%LOCALAPPDATA%\Dort\recovery` | Çökme hâlinde belgenizi geri getirmek içindir. `yedek` alt klasöründe, üzerine kaydettiğiniz dosyaların önceki hâli durur (dosya başına son üç). Belge içeriğini taşır ve şifrelenmez. Parolayla açılan dosyaların kurtarma kopyası alınmaz; parola diske yazılmaz |
 | Günlükler | `%LOCALAPPDATA%\Dort\logs` | Hata ayıklama kayıtları; gönderilmez |
+| İndirilen güncelleme | `%LOCALAPPDATA%\Dort\guncelleme` | Yeni sürümün kurulum dosyası; kurulumdan sonra silinir |
 | Kurulum günlükleri | `%TEMP%` | Kurulumun ve eski sürümün kaldırılmasının kayıtları; gönderilmez |
 | Kişisel sözlük, kendi şablonlarınız, imza resimleri | `%APPDATA%\Dort` | |
 | Yapay zekâ bağlantıları ve API anahtarları | `%APPDATA%\Dort` | Yalnız asistanı kullanırsanız oluşur. Anahtarlar Windows'un kullanıcıya özel şifrelemesiyle (DPAPI) saklanır |
@@ -47,17 +48,22 @@ silene kadar kalır.
 
 ## 4. İnternet ne zaman kullanılır?
 
-Yalnız sizin açık isteğinizle, şu durumlarda:
+Birincisi kendiliğinden, ötekiler yalnız sizin açık isteğinizle:
 
-1. **Yapay zekâ asistanı.** Asistan, siz bir bağlantı eklemedikçe kapalıdır. İnternetteki bir sağlayıcıyı kendi API
+1. **Güncelleme denetimi (1.6.1'den başlayarak).** Program açıkken günde bir kez GitHub'daki indirme sayfasından küçük bir dosya
+   okur ve yeni sürüm varsa haber verir. Kurulum dosyası yalnız siz "Güncelle" derseniz indirilir, yalnız siz "Şimdi Kur"
+   derseniz kurulur. Belge, ayar, kullanım bilgisi ya da sizi tanıtan bir numara gönderilmez. Her internet bağlantısında olduğu
+   gibi IP adresiniz, bağlanılan hizmet olan GitHub'a (GitHub, Inc., ABD) ulaşır ve onun gizlilik bildirimi kapsamında işlenir;
+   geliştirici bunu göremez. Hakkında penceresindeki "Yeni sürüm çıkınca haber ver" kutusundan kapatılır.
+2. **Yapay zekâ asistanı.** Asistan, siz bir bağlantı eklemedikçe kapalıdır. İnternetteki bir sağlayıcıyı kendi API
    anahtarınızla bağlayıp mesaj gönderdiğinizde; yazdığınız istek, açık belgenin ilgili içeriği ve (açıksa) ekran
    görüntüsü **sizin seçtiğiniz sağlayıcının sunucusuna** gönderilir. Bu aktarım sizinle o sağlayıcı arasındadır;
    verilerinizin orada nasıl işlendiği sağlayıcının kendi sözleşmesine ve gizlilik politikasına tabidir. Sağlayıcı
    yurt dışında olabilir. Geliştirici bu veriye erişmez. Bilgisayarınızda çalışan yerel bir yapay zekâ programı
    kullanırsanız veri bilgisayarınızdan çıkmaz.
-2. **"İnternete izin ver".** Açtığınız bir web sayfası internetten içerik istiyorsa ve siz izin verirseniz, o sayfa
+3. **"İnternete izin ver".** Açtığınız bir web sayfası internetten içerik istiyorsa ve siz izin verirseniz, o sayfa
    ayrı bir pencerede internete bağlanır.
-3. **Bağlantılara tıklamak.** Bir belgedeki bağlantıya, "GitHub Sayfası" ya da "Bağış Yap" komutlarına tıkladığınızda
+4. **Bağlantılara tıklamak.** Bir belgedeki bağlantıya, "GitHub Sayfası" ya da "Bağış Yap" komutlarına tıkladığınızda
    varsayılan tarayıcınız açılır.
 
 ## 5. Bu sayfadan indirme
