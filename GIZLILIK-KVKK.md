@@ -1,6 +1,6 @@
 # Gizlilik ve KVKK Bilgilendirmesi
 
-Son güncelleme: 28 Aralık 2026 · Dort Lab 1.6.1
+Son güncelleme: 30 Aralık 2026 · Dort Lab 1.6.2
 
 Bu metin, Dort'u indiren ve kullanan kişileri 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında
 bilgilendirmek için hazırlanmıştır. Kısa özeti şudur: **Dort sizden kişisel veri toplamaz.** Program bilgisayarınızda
@@ -50,7 +50,7 @@ silene kadar kalır.
 
 Birincisi kendiliğinden, ötekiler yalnız sizin açık isteğinizle:
 
-1. **Güncelleme denetimi (1.6.1'den başlayarak).** Program açıkken günde bir kez GitHub'daki indirme sayfasından küçük bir dosya
+1. **Güncelleme denetimi (1.6.1'den başlayarak).** Program açıkken saatte bir GitHub'daki indirme sayfasından küçük bir dosya
    okur ve yeni sürüm varsa haber verir. Kurulum dosyası yalnız siz "Güncelle" derseniz indirilir, yalnız siz "Şimdi Kur"
    derseniz kurulur. Belge, ayar, kullanım bilgisi ya da sizi tanıtan bir numara gönderilmez. Her internet bağlantısında olduğu
    gibi IP adresiniz, bağlanılan hizmet olan GitHub'a (GitHub, Inc., ABD) ulaşır ve onun gizlilik bildirimi kapsamında işlenir;

@@ -1,10 +1,38 @@
 # Sürüm Notları
 
+## Dort Lab 1.6.2 (30 Aralık 2026)
+
+Klasör sırtlığı ve 31 yeni şablon, tabloları birleştirme ve kesme sürümü; on uygulama yeniden tarandı, bulunan hatalar düzeltildi.
+
+> 1.6.2 en yeni sürümdür.
+
+**Klasör sırtlığı ve şablonlar**
+- Klasör sırtlığı (WLab ve ExLab): 61, 38 ve 34 × 192 mm ile 61 ve 38 × 285 mm; düz A4'e gerçek boyutunda basılır, kesilir. ExLab'da
+  kırk dosyanın bilgisi bir sayfaya yazılır, etiketler dolar. Dosya içindekiler listesi de vardır.
+- WLab: fiyat teklifi, teslim tutanağı, izin formu, ödev kapağı, hizmet sözleşmesi taslağı, haber bülteni. ExLab: puantaj, stok takibi,
+  kasa defteri, kredi planı, not çizelgesi, KDV'li teklif. SunLab: ders sunumu, tez savunması, iş planı, şirket tanıtımı.
+- NotLab'da üç Markdown şablonu; VisLab'da balık kılçığı, SWOT, zaman çizelgesi ve BPMN.
+
+**Tablolar (WLab ve ExLab)**
+- Tabloları Birleştir, Araya Tablo Al ve istenen satırdan ya da sütundan Tabloyu Böl. ExLab'da formüller yeni yerlerine göre yenilenir.
+
+**Güncelleme**
+- Yeni sürüm günde bir yerine saatte bir denetlenir. Hakkında penceresinden kapatılır.
+
+**Eklenenler**
+- WLab: Kapak Sayfası, Dosyadan Metin. PdfLab: Tablo Olarak Kopyala, Resmi Farklı Kaydet, bölümlerine göre bölme. SunLab: Fotoğraf Albümü.
+- FotoLab: çizgi, elips, numaralı işaret, F2 ile ad değiştirme. ProjectLab: Gantt'ı resim olarak kopyalama. Dosya > Kaydedilmeyenleri Kurtar.
+
+**Düzeltmeler**
+- ExLab: binlerce satırlık listede tek hücre yazınca pencere donmaz; birleşik hücreler kopyalanır; tabloya eklenen satırın formülü dolar.
+- WLab: düzenlenen denklem Word dosyasına eski hâliyle yazılmaz; tablo ve liste biçimi kaydedip açınca bozulmaz.
+- PdfLab: arama ve karartma bazı PDF'lerde sözcük atlamaz; çift aralıklı PDF Word'e düzgün paragraflarla çevrilir.
+- SunLab: Geri Al açıklamaları silmez. WebLab: Belge Olarak Aç metin kaybetmez. FaturaLab: iadeler tabloda ayrılır.
+- Kurtarılan eski kopya, sonradan değişen dosyanın üstüne sormadan yazılmaz.
+
 ## Dort Lab 1.6.1 (28 Aralık 2026)
 
 IEEE makale ve tez şablonları, denklem ve uzaktan güncelleme sürümü; on uygulama bir kez daha tarandı, bulunan hatalar düzeltildi.
-
-> 1.6.1 en yeni sürümdür.
 
 **Uzaktan güncelleme**
 - Dort günde bir kez bu sayfaya bakar; yeni sürüm varsa pencerenin üstünde "Güncelle" çıkar. İndirme, imza denetimi ve kurulum
