@@ -19,8 +19,8 @@ Geliştiren: **Enes İsa Göktaş ve Muhammed Emin Oğuz**.
 
 | | |
 |---|---|
-| **Kurulum dosyası** | [**Dort-Kurulum-1.6.2.exe**](https://github.com/Enesisagoktas/Dort-indir/releases/latest/download/Dort-Kurulum-1.6.2.exe) (yaklaşık 143 MB) |
-| Sürüm | 1.6.2 (30 Aralık 2026) |
+| **Kurulum dosyası** | [**Dort-Kurulum-1.6.3.exe**](https://github.com/Enesisagoktas/Dort-indir/releases/latest/download/Dort-Kurulum-1.6.3.exe) (yaklaşık 144 MB) |
+| Sürüm | 1.6.3 (1 Ocak 2027) |
 | Sistem | Windows 10 ya da 11, 64 bit. Yaklaşık 600 MB boş disk alanı |
 | Ücret | Ücretsiz |
 
@@ -30,7 +30,7 @@ Bütün sürümler: [Sürümler (Releases)](https://github.com/Enesisagoktas/Dor
 
 ## Kurulum (adım adım)
 
-1. Yukarıdaki bağlantıdan **Dort-Kurulum-1.6.2.exe** dosyasını indirin.
+1. Yukarıdaki bağlantıdan **Dort-Kurulum-1.6.3.exe** dosyasını indirin.
 2. İndirilen dosyaya çift tıklayın.
 3. Windows mavi bir pencereyle **"Windows kişisel bilgisayarınızı korudu"** diyebilir. Bu, dosyanın zararlı olduğu
    anlamına gelmez: Dort'un henüz ücretli bir kod imzalama sertifikası yoktur, bu yüzden Windows yayımcıyı tanımaz.
@@ -62,8 +62,8 @@ kullanıcılar için kuruluysa Windows bir kez yönetici izni ister.
 hâline döner, Gezgin'in Yeni menüsündeki Dort Lab girdileri silinir. Kurulumu başka bir yönetici hesabının
 parolasıyla yaptıysanız bu girdiler menüde kalabilir; tıklanınca dosya oluşmaz. Ayarlarınız ve kişisel sözlüğünüz silinmez.
 
-> Sürüm numarası hakkında: 1.6.2 **en yeni** sürümdür. Daha önce elden dağıtılmış 2.0.0 ve 2.1.0 numaralı deneme
-> kurulumları eskidir; numaralandırma yeniden başlatılmıştır. Bunlardan biri kuruluysa 1.6.2'nin kurulumu önce onu
+> Sürüm numarası hakkında: 1.6.3 **en yeni** sürümdür. Daha önce elden dağıtılmış 2.0.0 ve 2.1.0 numaralı deneme
+> kurulumları eskidir; numaralandırma yeniden başlatılmıştır. Bunlardan biri kuruluysa 1.6.3'ün kurulumu önce onu
 > kaldırır.
 
 ### İndirdiğiniz dosyayı doğrulama (isteğe bağlı)
@@ -74,13 +74,13 @@ Her sürümün yanında bir `.sha256` dosyası bulunur. İndirdiğiniz dosyanın
 2. Şu komutu, dosyayı indirdiğiniz klasörde çalıştırın:
 
    ```powershell
-   Get-FileHash .\Dort-Kurulum-1.6.2.exe -Algorithm SHA256
+   Get-FileHash .\Dort-Kurulum-1.6.3.exe -Algorithm SHA256
    ```
 
 3. Çıkan değer aşağıdakiyle aynı olmalıdır (büyük küçük harf fark etmez):
 
    ```
-   c0a207f30d81dd150b555013a46efd2c9f84f6e3c005480e3034c00217c4fdb3
+   1df7cc9fb165461c00031621b6ee32f3a48f9746a021c7e44455dcf4f6922da6
    ```
 
 Değer farklıysa dosyayı çalıştırmayın ve yeniden bu sayfadan indirin.

@@ -1,10 +1,36 @@
 # Sürüm Notları
 
+## Dort Lab 1.6.3 (1 Ocak 2027)
+
+Yazdırma sürümü: yalnız seçtiğiniz yer yazdırılır, Yazdır penceresi yenilendi.
+
+> 1.6.3 en yeni sürümdür.
+
+**Yalnız seçtiğinizi yazdırın**
+- Yazıyı, hücreleri, şekli, slaydı, görevi ya da sayfanın bir alanını seçin, sağ tık > Seçimi Yazdır… On uygulamada da çalışır. Daha önce
+  WLab'da seçim yerine sayfanın tamamı basılıyordu.
+
+**Yeni Yazdır penceresi**
+- Üstte sık kullanılanlar, altta üç başlık. Düzen: kitapçık, kâğıt başına 16'ya kadar sayfa, yüzdeyle ölçek, tek / çift, sondan başa sıra.
+  Kâğıt: yön, boyut, kenar, kalite, tepsi. Ekle: filigran ve sayfa numarası.
+- Ön ayarlar, yazıcının ayarları ve kuyruğu, iki yüze kendisi basamayan yazıcıda elle iki yüz.
+- Kâğıda dizilen sayfalar PDF'e kaydedilince yazı aranabilir kalır.
+
+**Uygulamalara özel**
+- WLab: açıklamaları, değişiklikleri ve sayfa rengini basma. ExLab: işaretlenen sayfaları birlikte basma. SunLab: slayt numarası, tarih, çerçeve.
+- ProjectLab: seçili görevler, sütunları kâğıda sığdırma. WebLab: ölçek, arka planı basmama, üst ve alt bilgi.
+- FotoLab: klasördeki bütün resimleri tek seferde basma. FaturaLab: birkaç faturayı birlikte basma. NotLab: LaTeX formülleri kâğıda doğru çıkar.
+
+**Düzeltmeler**
+- PDF olarak kaydederken disk dolarsa eski dosya bozulmaz, hata söylenir. Yarıda kalan baskı "gönderildi" diye bildirilmez.
+- Parolalı PDF'in parolasız geçici kopyası diskte kalmaz.
+
+**Denenmeyenler**
+- Gerçek yazıcıda denenmedi, çıktılar PDF dosyasında ölçüldü. Önemli bir işten önce bir iki sayfayla deneyin.
+
 ## Dort Lab 1.6.2 (30 Aralık 2026)
 
 Klasör sırtlığı ve 31 yeni şablon, tabloları birleştirme ve kesme sürümü; on uygulama yeniden tarandı, bulunan hatalar düzeltildi.
-
-> 1.6.2 en yeni sürümdür.
 
 **Klasör sırtlığı ve şablonlar**
 - Klasör sırtlığı (WLab ve ExLab): 61, 38 ve 34 × 192 mm ile 61 ve 38 × 285 mm; düz A4'e gerçek boyutunda basılır, kesilir. ExLab'da
